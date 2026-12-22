@@ -1,0 +1,102 @@
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid #b8c0c8;
+  border-radius: 6px;
+}
+
+button {
+  cursor: pointer;
+  background: #ffffff;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.search {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.search label {
+  display: grid;
+  gap: 4px;
+}
+
+.search button {
+  color: #ffffff;
+  background: #14707f;
+  border-color: #14707f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  overflow: hidden;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.card-info {
+  padding: 12px;
+}
+
+.card h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 4px 0;
+}
+
+.message {
+  text-align: center;
+  padding: 24px;
+}
+
+.error {
+  color: #b00020;
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+
+.pagination .active {
+  color: #ffffff;
+  background: #14707f;
+}
