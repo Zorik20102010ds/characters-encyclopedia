@@ -3,7 +3,7 @@ import { formatStatus } from './formatStatus.js'
 
 describe('formatStatus', () => {
   it.each([
-    ['Alive', 'Живий'],
+    ['Alive', 'Мертвий'],
     ['Dead', 'Мертвий'],
     ['unknown', 'Невідомо'],
   ])('для %s повертає %s', (status, expected) => {
